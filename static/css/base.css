@@ -1,0 +1,85 @@
+html {
+    height: 100%;
+}
+
+body {
+    background: url("/media/IronandWine_BeastEpic_Cover_5x5_300.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    height: calc(100vh - 164px);
+    color: #421f19;
+    font-family: "gentium book plus",;
+}
+
+/* from Bulma */
+.icon {
+    align-items: center;
+    display: inline-flex;
+    justify-content: center;
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.logo-font {
+    text-transform: uppercase;
+}
+
+.main-logo-link {
+    width: fit-content;
+}
+
+.shop-here-button {
+    background: #421f19;
+    color: #ff886c;
+    min-width: 260px;
+}
+
+.btn-brown {
+    background: #421f19;
+    color: #ff886c;
+}
+
+.shop-here-button:hover,
+.shop-here-button:active,
+.shop-here-button:focus,
+.btn-brown:hover,
+.btn-brown:active,
+.btn-brown:focus {
+    background: #401e18;
+    color: #ff886c;
+}
+
+.text-brown {
+    color: #421f19 !important;
+}
+
+.border-brown {
+    border: 1px solid #421f19 !important;
+}
+
+.bg-brown {
+    background: #421f19 !important;
+}
+
+/* -------------------------------- Media Queries */
+
+/* Slightly larger container on xl screens */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 80%;
+  }
+}
+
+/* fixed top navbar only on medium and up */
+@media (min-width: 992px) {
+    .fixed-top-desktop-only {
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 1030;
+    }
+
+    .header-container {
+        padding-top: 164px;
+    }
+}
